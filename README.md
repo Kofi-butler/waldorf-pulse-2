@@ -62,3 +62,4 @@ Save a personal init patch with the oscillator mixer balanced and the filter env
 Waldorf Pulse 2 is a product of Waldorf Music. Windows is a trademark of Microsoft Corporation. This page is an independent write-up and is not affiliated with or endorsed by Waldorf Music.
 
 <!-- m:d1488063e2 -->
+
